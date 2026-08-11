@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "Merienda";
+  src: url("../fonts/Merienda-VariableFont_wght.ttf");
+}
+
+.firstBlock {
+  min-height: 600px;
+  background-image: url("../img/firstBlock.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: "Merienda";
+  padding-top: 40px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
+}
+
+
+
+.firstBlockInfo {
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 670px;
+  margin-top: 70px;
+  color: #ffffff;
+}
+
+.mainInfo {
+  font-size: 40px;
+  margin-bottom: 5px;
+}
+
+.otherInf {
+  text-align: center;
+}
+
+.moreBtn {
+  width: 120px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px white solid;
+  background-color: #ffffff00;
+  color: #ffffff;
+  font-family: Merienda;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
+  font-size: 14px;
+  font-weight: 100;
+}

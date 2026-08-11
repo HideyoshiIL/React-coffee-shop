@@ -1,0 +1,31 @@
+
+.header {
+  display: flex;
+  width: 355px;
+  height: 40px;
+  margin-left: 90px;
+  color: #f0efef;
+  justify-content: space-between;
+  font-family: "Merienda";
+  font-size: 12px;
+  font-weight: 100;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  width: 300px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+li{
+  margin-right: 20px;
+  padding-top: 23px;
+}
+
+.logo{
+  width: 150px;
+  height: 43px;
+}
