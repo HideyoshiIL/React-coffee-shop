@@ -1,0 +1,10 @@
+.footer {
+  display: flex;
+  height: 150px;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.grainsFooter {
+  margin-top: 20px;
+}

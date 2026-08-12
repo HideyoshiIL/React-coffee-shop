@@ -1,0 +1,28 @@
+.cadrOfBest {
+  display: flex;
+  width: 220px;
+  height: 240px;
+  margin: 30px;
+
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffffb7;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.imgOfBest {
+  width: 150px;
+  height: 130px;
+  margin-bottom: 10px;
+}
+
+.priceOfBest {
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-right: 15px;
+  align-self: flex-end;
+}

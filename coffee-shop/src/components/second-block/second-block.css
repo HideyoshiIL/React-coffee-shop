@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Merienda";
+  src: url("../fonts/Merienda-VariableFont_wght.ttf");
+}
+
+
+
+.secondBlock {
+  height: 520px;
+  font-family: "Merienda";
+  font-size: 14px;
+  font-weight: 300;
+  margin-bottom: 30px;
+}

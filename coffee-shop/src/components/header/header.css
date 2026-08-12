@@ -1,10 +1,7 @@
-
 .header {
   display: flex;
   width: 355px;
   height: 40px;
-  margin-left: 90px;
-  color: #f0efef;
   justify-content: space-between;
   font-family: "Merienda";
   font-size: 12px;
@@ -20,12 +17,29 @@ ul {
   padding-left: 20px;
 }
 
-li{
+li {
   margin-right: 20px;
   padding-top: 23px;
 }
 
-.logo{
+li:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+img:hover {
+  cursor: pointer;
+}
+
+.logo {
   width: 150px;
   height: 43px;
+}
+
+.white {
+  color: #f0efef;
+}
+
+.dark {
+  text-shadow: 0 0;
 }

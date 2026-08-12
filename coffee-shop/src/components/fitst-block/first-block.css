@@ -9,11 +9,13 @@
   background-size: cover;
   background-repeat: no-repeat;
   font-family: "Merienda";
-  padding-top: 40px;
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
+  padding-top: 20px;
 }
 
-
+.firstHeader {
+  margin-left: 90px;
+}
 
 .firstBlockInfo {
   margin: 0 auto;
@@ -45,4 +47,9 @@
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
   font-size: 14px;
   font-weight: 100;
+}
+
+.moreBtn:hover {
+  cursor: pointer;
+  transform: scale(1.1);
 }

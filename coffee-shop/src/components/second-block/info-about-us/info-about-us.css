@@ -1,0 +1,17 @@
+.aboutUs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#about {
+  margin-top: 60px;
+}
+
+.info{
+  width: 580px;
+  height: 223px;
+  text-align: center;
+}
+
