@@ -1,0 +1,74 @@
+@font-face {
+  font-family: "Merienda";
+  src: url("../../fonts/Merienda-VariableFont_wght.ttf");
+}
+
+.thirdBlockSecondPage {
+  font-family: "Merienda";
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 40px;
+}
+
+.searchFilter {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.searchInArr {
+  width: 284px;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+}
+
+#searchIn {
+  font-family: "Merienda";
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+  width: 180px;
+  height: 30px;
+  border: 0;
+  border-radius: 4px;
+  box-shadow: 1px 0 15px rgba(0, 0, 0, 0.25);
+
+}
+
+.filterInArr {
+  width: 326px;
+  height: 30px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+}
+
+button.brazil,
+.kenya,
+.columbia {
+  font-family: "Merienda";
+  width: 75px;
+  height: 30px;
+  border: 0px;
+  border-radius: 4px;
+  box-shadow: 1px 0 15px rgba(0, 0, 0, 0.25);
+  background-color: white;
+}
+
+.btnsFilter {
+  margin-left: 10px;
+}
+
+.grainsInMesh {
+  height: 900px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) ;
+  justify-content: center;
+
+}

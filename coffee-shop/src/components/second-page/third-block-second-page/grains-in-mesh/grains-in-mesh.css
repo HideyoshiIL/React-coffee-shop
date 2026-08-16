@@ -1,0 +1,9 @@
+@font-face {
+  font-family: "Merienda";
+  src: url("../../../fonts/Merienda-VariableFont_wght.ttf");
+}
+
+.cadrOfBest {
+  box-shadow: 1px 0 15px rgba(0, 0, 0, 0.25);
+  
+}
