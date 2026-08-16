@@ -1,18 +1,27 @@
 
-import "./header.css"
+import { Link } from "react-router-dom";
+
 import logo from "../img/Logo.png"
 import darkLogo from "../img/darkLogo.png"
 
+import "./header.css"
+
 function Header({ color }) {
 
-  const colorOfHeader = color === "white" ? 'white': 'dark';
+  const colorOfHeader = color === "white" ? 'white' : 'dark';
   const imgColor = color === "white" ? logo : darkLogo;
+
 
   return (
     <header className={`header ${colorOfHeader}`}>
-      <img src={imgColor} alt="Logo coffee shop" className="logo" />
+      <Link to="/">
+        <img src={imgColor} alt="Logo coffee shop" className="logo"/>
+      </Link>
+
       <ul>
-        <li>Our coffee</li>
+        <li>
+          <Link to="/our-coffee" className={colorOfHeader}>Our coffee</Link>
+        </li>
         <li>For your pleasure</li>
       </ul>
     </header>

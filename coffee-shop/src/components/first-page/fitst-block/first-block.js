@@ -1,5 +1,5 @@
-import Header from "../header/header";
-import GrainsImg from "../grains-Img/grains-Img";
+import Header from "../../header/header";
+import GrainsImg from "../../grains-Img/grains-Img";
 
 
 import "./first-block.css";
@@ -8,9 +8,7 @@ import "./first-block.css";
 function FirstBlock() {
   return (
     <div className="firstBlock">
-      <div className="firstHeader">
-        <Header color={"white"} />
-      </div>
+      <Header color={"white"} />
       <div className="firstBlockInfo">
         <h1 className="mainInfo">Everything You Love About Coffee</h1>
         <GrainsImg color={"white"} />

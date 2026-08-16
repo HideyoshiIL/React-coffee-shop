@@ -1,13 +1,13 @@
 @font-face {
   font-family: "Merienda";
-  src: url("../fonts/Merienda-VariableFont_wght.ttf");
+  src: url("../../fonts/Merienda-VariableFont_wght.ttf");
 }
 
 
 .thirdBlock {
   display: flex;
   height: 500px;
-  background-image: url("../img/thirdBlock.jpg");
+  background-image: url("../../img/thirdBlock.jpg");
   justify-content: center;
   flex-direction: column;
   text-align: center;

@@ -7,6 +7,7 @@
   font-size: 12px;
   font-weight: 100;
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
+  margin-left: 90px;
 }
 
 ul {
@@ -20,26 +21,41 @@ ul {
 li {
   margin-right: 20px;
   padding-top: 23px;
+
 }
 
 li:hover {
   cursor: pointer;
   transform: scale(1.1);
+  transition: 0.2s;
 }
 
-img:hover {
+a {
+  text-decoration: none;
+}
+
+a.dark {
+  color: #000000;
+}
+
+.logo:hover {
   cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.2s;
 }
 
 .logo {
-  width: 150px;
+  width: 110px;
   height: 43px;
 }
+
 
 .white {
   color: #f0efef;
 }
 
-.dark {
+.header.dark {
   text-shadow: 0 0;
+  color: #000000;
+  margin-left: 0;
 }

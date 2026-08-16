@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "Merienda";
+  src: url("../../fonts/Merienda-VariableFont_wght.ttf");
+}
+
+.hedOur {
+  background-image: url("../../img/coffee-shop-1209863_1920.png");
+  height: 260px;
+  padding-top: 20px;
+  background-repeat: no-repeat;
+  font-family: "Merienda";
+}
+
+.nameOfPage {
+  color: white;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 40px;
+  font-weight: 700;
+}

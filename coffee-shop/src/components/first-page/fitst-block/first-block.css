@@ -1,11 +1,11 @@
 @font-face {
   font-family: "Merienda";
-  src: url("../fonts/Merienda-VariableFont_wght.ttf");
+  src: url("../../fonts/Merienda-VariableFont_wght.ttf");
 }
 
 .firstBlock {
   min-height: 600px;
-  background-image: url("../img/firstBlock.jpg");
+  background-image: url("../../img/firstBlock.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   font-family: "Merienda";
@@ -13,9 +13,6 @@
   padding-top: 20px;
 }
 
-.firstHeader {
-  margin-left: 90px;
-}
 
 .firstBlockInfo {
   margin: 0 auto;
@@ -52,4 +49,5 @@
 .moreBtn:hover {
   cursor: pointer;
   transform: scale(1.1);
+  transition: 0.2s;
 }

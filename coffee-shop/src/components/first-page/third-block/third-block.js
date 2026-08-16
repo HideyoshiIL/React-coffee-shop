@@ -1,7 +1,7 @@
 import BestGrains from "./best-grains/best-grains";
-import Solimo from "../img/Solimo.jpg"
-import Presto from "../img/Pesto.jpg"
-import Aromistico from "../img/AROMISTICO.jpg"
+import Solimo from "../../img/Solimo.jpg"
+import Presto from "../../img/Pesto.jpg"
+import Aromistico from "../../img/AROMISTICO.jpg"
 
 import "./third-block.css"
 

@@ -1,4 +1,4 @@
-import GrainsImg from "../../grains-Img/grains-Img";
+import GrainsImg from "../../../grains-Img/grains-Img"
 
 import "./info-about-us.css"
 

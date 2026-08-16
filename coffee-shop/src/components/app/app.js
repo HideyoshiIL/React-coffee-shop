@@ -1,17 +1,20 @@
-import FirstBlock from "../fitst-block/first-block";
-import SecondBlock from "../second-block/second-block";
-import ThirdBlock from "../third-block/third-block";
+import { Routes, Route } from "react-router-dom";
+
+import HomePage from "../../pages/home-page/HomePage";
+import OurCoffee from "../../pages/our-coffee/our-coffee";
 import Footer from "../footer/footer";
 
 import "./app.css"
 
+
 function App() {
   return (
     <div className="app">
-      <FirstBlock/>
-      <SecondBlock/>
-      <ThirdBlock/>
-      <Footer/>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/our-coffee" element={<OurCoffee />} />
+      </Routes>
+      <Footer />
     </div>
   )
 }

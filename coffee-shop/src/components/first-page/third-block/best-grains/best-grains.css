@@ -26,3 +26,9 @@
   margin-right: 15px;
   align-self: flex-end;
 }
+
+.cadrOfBest:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.5s;
+}
