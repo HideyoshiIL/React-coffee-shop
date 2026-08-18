@@ -10,18 +10,18 @@ import "./third-block-second-page.css"
 
 function SearchOrFilter() {
   const grainArray = [
-    { name: "Solimo Coffee Beans 2 kg", price: "10.73", imgUrl: Solimo, id: 1 },
-    { name: "Presto Coffee Beans 1 kg", price: "15.99", imgUrl: Presto, id: 2 },
-    { name: "Aromistico Coffee 1 kg", price: "6.99", imgUrl: Aromistico, id: 3 },
-    { name: "Sol Coffee Beans 3 kg", price: "12.73", imgUrl: Solimo, id: 4 },
-    { name: "Pres Coffee Beans 2 kg", price: "16.99", imgUrl: Presto, id: 5 },
-    { name: "Aromi Coffee 2 kg", price: "8.99", imgUrl: Aromistico, id: 6 },
-    { name: "Solimo Coffee Beans 2 kg", price: "10.73", imgUrl: Solimo, id: 7 },
-    { name: "Presto Coffee Beans 1 kg", price: "15.99", imgUrl: Presto, id: 8 },
-    { name: "Aromistico Coffee 1 kg", price: "6.99", imgUrl: Aromistico, id: 9 },
-    { name: "Sol Coffee Beans 3 kg", price: "12.73", imgUrl: Solimo, id: 10 },
-    { name: "Pres Coffee Beans 2 kg", price: "16.99", imgUrl: Presto, id: 11 },
-    { name: "Aromi Coffee 2 kg", price: "8.99", imgUrl: Aromistico, id: 12 }
+    { name: "Solimo Coffee Beans 2 kg", price: "10.73", imgUrl: Solimo, id: 1, country: "Brazil" },
+    { name: "Presto Coffee Beans 1 kg", price: "15.99", imgUrl: Presto, id: 2, country: "Kenya" },
+    { name: "Aromistico Coffee 1 kg", price: "6.99", imgUrl: Aromistico, id: 3, country: "Columbia" },
+    { name: "Sol Coffee Beans 3 kg", price: "12.73", imgUrl: Solimo, id: 4, country: "Brazil" },
+    { name: "Pres Coffee Beans 2 kg", price: "16.99", imgUrl: Presto, id: 5, country: "Kenya" },
+    { name: "Aromi Coffee 2 kg", price: "8.99", imgUrl: Aromistico, id: 6, country: "Columbia" },
+    { name: "Solimo Coffee Beans 2 kg", price: "10.73", imgUrl: Solimo, id: 7, country: "Brazil" },
+    { name: "Presto Coffee Beans 1 kg", price: "15.99", imgUrl: Presto, id: 8, country: "Kenya" },
+    { name: "Aromistico Coffee 1 kg", price: "6.99", imgUrl: Aromistico, id: 9, country: "Columbia" },
+    { name: "Sol Coffee Beans 3 kg", price: "12.73", imgUrl: Solimo, id: 10, country: "Brazil" },
+    { name: "Pres Coffee Beans 2 kg", price: "16.99", imgUrl: Presto, id: 11, country: "Kenya" },
+    { name: "Aromi Coffee 2 kg", price: "8.99", imgUrl: Aromistico, id: 12, country: "Columbia" }
   ];
 
   const [showArr, setShowArr] = useState(grainArray);
@@ -40,6 +40,12 @@ function SearchOrFilter() {
     }
   }
 
+  function filterGrains(e) {
+    const newArr = grainArray.filter(item => {
+      return item.country === e.target.name
+    })
+    return setShowArr(newArr);
+  }
 
   return (
     <div className="thirdBlockSecondPage">
@@ -59,10 +65,9 @@ function SearchOrFilter() {
         </div>
         <div className="filterInArr">
           Of filter
-          <div className="btnsFilter"></div>
-          <button className="brazil">Brazil</button>
-          <button className="kenya">Kenya</button>
-          <button className="columbia">Columbia</button>
+          <button className="brazil" onClick={filterGrains} name="Brazil">Brazil</button>
+          <button className="kenya" onClick={filterGrains} name="Kenya">Kenya</button>
+          <button className="columbia" onClick={filterGrains} name="Columbia">Columbia</button>
 
         </div>
       </div>
