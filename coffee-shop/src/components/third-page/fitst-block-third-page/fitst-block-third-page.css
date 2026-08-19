@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "Merienda";
+  src: url("../../fonts/Merienda-VariableFont_wght.ttf");
+}
+
+.headerForPleasure {
+  background-image: url("../../img/8147359bb40f13cb911e85099cd2988a039076fa.jpg");
+  background-position: 0 -250px;
+  height: 260px;
+  padding-top: 20px;
+  background-repeat: no-repeat;
+  font-family: "Merienda";
+  background-size: cover;
+}
+
+.nameOfPage {
+  color: white;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 40px;
+  font-weight: 700;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.61);
+}

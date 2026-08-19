@@ -3,12 +3,12 @@ import AboutOurBeans from "../../components/second-page/second-blok-second-page/
 import SearchOrFilter from "../../components/second-page/third-block-second-page/third-block-second-page.js";
 
 
-function OurCoffee() {
+function OurCoffee({grainArray}) {
   return (
     <>
       <HeaderOurCoffee />
       <AboutOurBeans />
-      <SearchOrFilter/>
+      <SearchOrFilter grainArray={grainArray}/>
     </>
   )
 }

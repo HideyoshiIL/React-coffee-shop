@@ -8,7 +8,6 @@
   font-family: "Merienda";
   display: flex;
   flex-direction: column;
-
   align-items: center;
 }
 
@@ -45,7 +44,7 @@
   font-weight: 400;
 }
 
-#aboutHr{
+#aboutHr {
   margin-top: 60px;
   width: 250px;
   background-color: #000000;
